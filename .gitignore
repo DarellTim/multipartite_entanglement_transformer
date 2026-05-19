@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+
+# Exclude anti-saturation models (will upload to Zenodo)
+**/antisat_model_seed*.pth
+**/antisat_history_seed*.pkl
+**/a_history_seed*.pkl
